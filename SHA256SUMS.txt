@@ -1,0 +1,2 @@
+db6680fe5789123de2f1dae5cffb172424b7c31dec59c2eca4d4ba685ed2acf0  Dudu-Demo-Windows-x64.zip
+c0b8905da5b9fc2a5748598dc2edb74cc3f795466ed96b3f5f087868d787a312  Dudu-Demo-macOS-arm64.zip
